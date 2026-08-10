@@ -17,14 +17,14 @@ const Ownerdashboard = () => {
 
   // const [error, setError] = useState('');
   // const [success, setsuccess] = useState('');
-const fetchmarchentanddeliveryboy = async () => {
+const fetchmarchentanddeliveryboy = async () => { 
       try {
         const res = await api.get("/api/marchent/data");
         setmarchent(res.data.admin);
         setdelivery(res.data.delivery);
       } catch (err) {
         console.error(err);
-      } finally {
+      } finally {          
         setLoading(false);
       }
     };

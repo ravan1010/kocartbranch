@@ -18,6 +18,7 @@ import MerchantSettlement from './pages/paymentsetttlement';
 import DeliveryList from './pages/deliveryData';
 import KocartPayment from './pages/kocartamountsettlement';
 import DeliveryAmountsettlement from './pages/deliveryamountsettlement';
+import AutoActive from './pages/autoActivePage';
 
 
 function App() {
@@ -45,6 +46,7 @@ function App() {
               <Route path='/pickup' element={<Pickuporder />} />
               <Route path='/delivered' element={<Deliveredorder />} />
               <Route path='/cancelled' element={<Cancelledorder />} /> --- IGNORE ---
+              <Route path='/auto/active' element={<AutoActive />} />
           </Route>
         </Routes>
       </Router>
