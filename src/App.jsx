@@ -19,6 +19,7 @@ import DeliveryList from './pages/deliveryData';
 import KocartPayment from './pages/kocartamountsettlement';
 import DeliveryAmountsettlement from './pages/deliveryamountsettlement';
 import AutoActive from './pages/autoActivePage';
+import EmailForm from './pages/EmailForm';
 
 
 function App() {
@@ -27,6 +28,7 @@ function App() {
     <>
       <Router>
         <Routes>
+          <Route path='/admin/mail' element={< EmailForm />} />
           <Route path='/register' element={<Branchlog />} />
           <Route path='/branch-auth-success' element={<Branchverify />} />
 
