@@ -50,9 +50,9 @@ const EmailForm = () => {
         </label>
 
          <input
-          type="who"
+          type="how"
           placeholder="Enter your email address"
-          value={email}
+          value={how}
           onChange={(e) => setHow(e.target.value)}
           required
           className="w-full border p-3 rounded-lg mb-4"
