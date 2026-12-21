@@ -44,6 +44,20 @@ const EmailForm = () => {
 
       <form onSubmit={handleSubmit}>
 
+         {/* How */}
+        <label className="block mb-2 font-medium">
+          who
+        </label>
+
+         <input
+          type="who"
+          placeholder="Enter your email address"
+          value={email}
+          onChange={(e) => setHow(e.target.value)}
+          required
+          className="w-full border p-3 rounded-lg mb-4"
+        />
+
         {/* Email */}
         <label className="block mb-2 font-medium">
           Email Address
@@ -58,26 +72,7 @@ const EmailForm = () => {
           className="w-full border p-3 rounded-lg mb-4"
         />
 
-        {/* How */}
-        <label className="block mb-2 font-medium">
-          How did you hear about Degital?
-        </label>
-
-        <select
-          value={how}
-          onChange={(e) => setHow(e.target.value)}
-          required
-          className="w-full border p-3 rounded-lg mb-4"
-        >
-          <option value="">Select an option</option>
-          <option value="Google">Google</option>
-          <option value="YouTube">YouTube</option>
-          <option value="Instagram">Instagram</option>
-          <option value="Facebook">Facebook</option>
-          <option value="WhatsApp">WhatsApp</option>
-          <option value="Friends">Friends / Referral</option>
-          <option value="Other">Other</option>
-        </select>
+       
 
         <button
           type="submit"
